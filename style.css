@@ -1,0 +1,138 @@
+
+/* style.css */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: black;
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+}
+
+#site-title {
+  color: red;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-right a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+
+#searchBox, #poemSearchBox {
+  padding: 6px;
+  border-radius: 5px;
+  border: none;
+  width: 250px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  background-color: #222;
+  padding: 30px;
+}
+
+.book-cover {
+  width: 180px;
+  height: auto;
+  margin-right: 20px;
+}
+
+.read-btn {
+  background-color: red;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.popular-books {
+  padding: 20px;
+  background-color: #1a1a1a;
+}
+
+.book-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.book-list.horizontal {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+}
+
+.book {
+  background-color: #2b2b2b;
+  padding: 10px;
+  border-radius: 8px;
+  width: 200px;
+  text-align: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 300px;
+}
+
+.book img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.book h3 {
+  margin: 10px 0 5px;
+  font-size: 16px;
+  color: white;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+footer {
+  padding: 20px;
+  background-color: #111;
+  text-align: center;
+}
+
+footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+footer ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+.nav-bottom {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 30px;
+}
+
+.nav-btn {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+

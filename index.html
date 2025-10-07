@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PoetryHub</title>
+  <link rel="stylesheet" href="style.css" />
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c0392b">
+
+
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <span id="site-title">Literary Hub</span>
+      <input type="text" id="searchBox" placeholder="Search for books or poems..." />
+      <div class="nav-right">
+        <a href="books.html">Books</a>
+        <a href="poems.html">Poems</a>
+        <a href="featured.html">Inspiration</a>
+        <a href="collection.html">My Collection</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <img src="images\5.jpg" alt="Book Cover" class="book-cover" />
+      <div class="book-info">
+        <p>A classic novel by Jane Austen, exploring love, class, and reputation in 19th-century England.</p>
+        <button id="readNowBtn" class="read-btn">Read Now</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="popular-books">
+    <h2>Popular Books</h2>
+    <div class="book-list horizontal" id="bookList">
+      <div class="book">
+        <img src="images\1.jpg" alt="locked in love" />
+        <h3>Locked in Love</h3>
+        <a href="books/lockedinlove.pdf" class="read-btn" target="_blank">Read Now</a>
+      </div>
+      <div class="book">
+        <img src="images\2.jpg" alt="locked in love" />
+        <h4>Locked in Love</h4>
+        <a href="books/lockedinlove.pdf" class="read-btn" target="_blank">Read Now</a>
+      </div>
+      <div class="Book">
+        <img src="images\3.jpg" alt="locked in love" />
+        <h5>Lockerbye</h5>
+        <a href="books/lockedinlove.pdf" class="read-btn" target="_blank">Read Now</a>
+      </div>
+       <div class="book">
+        <img src="images\4.jpg" alt="locked in love" />
+        <h5>Lockerbye</h5>
+        <a href="books/lockedinlove.pdf" class="read-btn" target="_blank">Read Now</a>
+      </div> 
+      <div class="book">
+        <img src="images\7.jpg" alt="locked in love" />
+        <h5>Lockerbye</h5>
+        <a href="books/lockedinlove.pdf" class="read-btn" target="_blank">Read Now</a>
+      </div>
+       <div class="book">
+        <img src="images\88.jpg" alt="locked in love" />
+        <h5>Lockerbye</h5>
+        <a href="books/lockedinlove.pdf" class="read-btn" target="_blank">Read Now</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <ul>
+      <li><a href="books.html">Books</a></li>
+      <li><a href="contact.html">Contact Us 0711111111</a></li>
+    </ul>
+  </footer>
+
+  <script src="script.js"></script>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('service-worker.js')
+      .then(reg => console.log('Service worker registered:', reg))
+      .catch(err => console.error('Service worker registration failed:', err));
+  }
+</script>
+
+</body>
+</html>
